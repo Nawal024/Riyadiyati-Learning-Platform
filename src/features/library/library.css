@@ -1,0 +1,93 @@
+.search-box { position: relative; margin-bottom: var(--space-5); }
+.search-box > .icon3d { position: absolute; inset-inline-start: 14px; top: 50%; transform: translateY(-50%); z-index: 1; }
+.search-box .input { padding-inline-start: 54px; min-height: 60px; border-radius: 999px; font-size: 16px; box-shadow: var(--shadow-sm); border-color: transparent; }
+.search-result { display: flex; flex-direction: column; gap: var(--space-2); transition: box-shadow 0.2s; }
+.search-result:hover { box-shadow: var(--shadow); }
+
+.tabs { display: flex; gap: var(--space-2); margin-bottom: var(--space-4); flex-wrap: wrap; }
+.tab {
+  padding: 8px 22px;
+  border-radius: 999px;
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  font-weight: 600;
+  line-height: 1.6;
+}
+.tab.active { background: var(--grad-sky); color: var(--white); border-color: transparent; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), var(--shadow-sky); }
+
+.section-card .unit-badge { margin-bottom: var(--space-1); }
+.unit-lessons { margin: var(--space-2) 0 0; padding-inline-start: 20px; font-size: 14px; color: var(--ink-soft); line-height: 1.9; }
+
+.lesson-row { display: flex; align-items: center; gap: var(--space-4); transition: box-shadow 0.2s, transform 0.2s; }
+.lesson-row:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.lesson-row-body { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.lesson-num {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, var(--pink-50), var(--pink-100));
+  color: var(--pink-600);
+  font-weight: 800;
+  box-shadow: inset 0 1px 0 #fff, 0 4px 10px -4px rgba(229, 48, 127, 0.35);
+}
+
+.lesson { display: flex; flex-direction: column; gap: var(--space-5); }
+.laws { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.law-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(255, 198, 222, 0.55), transparent 45%),
+    linear-gradient(150deg, var(--white), var(--sky-50));
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.law-title { font-size: 14px; font-weight: 600; color: var(--sky-700); }
+.law-formula { font-size: 22px; font-weight: 700; color: var(--ink); }
+.lesson-text { font-size: 17px; line-height: 2; }
+
+.example-problem {
+  font-size: 20px;
+  font-weight: 700;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--sky-50);
+}
+.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  border: 1px solid var(--sky-100);
+  font-size: 18px;
+}
+.step-num {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--sky-100);
+  color: var(--sky-700);
+  font-size: 14px;
+  font-weight: 700;
+}
+.steps li.step-answer { background: var(--success-soft); border-color: #a8ebd1; font-weight: 700; }
+.step-answer .step-num { background: var(--success); color: var(--white); }
+
+.video { position: relative; padding-top: 56.25%; border-radius: var(--radius); overflow: hidden; background: var(--sky-100); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lesson-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }

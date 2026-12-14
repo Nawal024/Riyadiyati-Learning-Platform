@@ -1,0 +1,42 @@
+/* تعتمد ألعاب المطابقة والسباق والعجلة على أنماط الخيارات العامة في components.css */
+
+.game-score { font-size: 40px; font-weight: 800; color: var(--pink-600); }
+
+/* لعبة المطابقة */
+.match-board { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+.match-col { display: flex; flex-direction: column; gap: var(--space-2); }
+.match-col h3 { font-size: 15px; color: var(--ink-soft); text-align: center; }
+.match-item {
+  min-height: 72px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  background: var(--white);
+  border: 1.5px solid var(--sky-200);
+  box-shadow: var(--shadow-sm);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+  transition: border-color 0.2s, background 0.2s, opacity 0.3s;
+}
+.match-item.law { background: var(--sky-50); }
+.match-item.example { background: var(--pink-50); border-color: var(--pink-200); }
+.match-item.active { border-color: var(--sky-500); box-shadow: 0 0 0 4px var(--sky-100); }
+.match-item.done { opacity: 0.45; border-color: var(--success); background: var(--success-soft); }
+.match-item.shake { border-color: var(--danger); }
+@media (max-width: 420px) { .match-item { font-size: 14px; padding: var(--space-2); } }
+
+/* لعبة السباق */
+/* يتقدم المتسابق من اليمين إلى اليسار نحو القمة، وفق اتجاه القراءة */
+.track { position: relative; display: flex; flex-direction: column; gap: var(--space-2); padding-left: 40px; }
+.lane { position: relative; height: 58px; border-radius: 999px; background: linear-gradient(90deg, var(--sky-50), var(--white)); border: var(--border); box-shadow: inset 0 2px 6px rgba(14, 116, 166, 0.08); }
+.ghost-lane { background: linear-gradient(90deg, var(--pink-50), var(--white)); }
+.runner { position: absolute; top: 50%; transform: translateY(-50%); line-height: 0; transition: right 0.35s ease; }
+.finish { position: absolute; left: -4px; top: 50%; transform: translateY(-50%); line-height: 0; }
+
+/* عجلة القوانين */
+.wheel-layout { display: grid; gap: var(--space-5); align-items: start; }
+@media (min-width: 820px) { .wheel-layout { grid-template-columns: 1fr 1fr; } }
+.wheel-wrap { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
+.wheel { width: min(320px, 80vw); height: min(320px, 80vw); filter: drop-shadow(0 14px 24px rgba(14, 116, 166, 0.25)); }
+.wheel-pointer { position: absolute; top: -12px; font-size: 34px; color: var(--pink-500); z-index: 1; line-height: 1; filter: drop-shadow(0 4px 4px rgba(229, 48, 127, 0.35)); }
+.wheel-panel { display: flex; flex-direction: column; gap: var(--space-3); }

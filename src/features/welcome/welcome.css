@@ -1,0 +1,90 @@
+.welcome {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: var(--space-6) var(--space-4);
+  overflow: hidden;
+  background: #bfe6fb;
+}
+
+.hero-bg { position: absolute; inset: 0; pointer-events: none; }
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+}
+/* طبقة شفافة لتحسين وضوح البطاقة على الشاشات الصغيرة */
+.hero-veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 55%, rgba(255, 255, 255, 0.35), transparent 60%);
+}
+@media (max-width: 700px) {
+  .hero-img { object-position: 50% 50%; }
+  .hero-veil { background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.25) 100%); }
+}
+
+.welcome-panel { position: relative; z-index: 1; width: 100%; max-width: 470px; }
+.welcome-card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: saturate(1.5) blur(20px);
+  -webkit-backdrop-filter: saturate(1.5) blur(20px);
+  border-radius: 34px;
+  padding: var(--space-6) var(--space-5);
+  box-shadow: 0 30px 70px -30px rgba(3, 105, 161, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+}
+.welcome-brand { display: flex; align-items: center; gap: var(--space-3); }
+.welcome-brand h1 { font-size: 27px; line-height: 1.45; }
+.welcome-teacher { color: var(--pink-600); font-weight: 600; font-size: 15px; }
+.welcome-slogan { color: var(--ink-soft); line-height: 1.95; font-size: 15px; }
+.welcome-hello {
+  font-size: 21px;
+  background: linear-gradient(90deg, var(--sky-600), var(--pink-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  width: fit-content;
+}
+
+.field { display: flex; flex-direction: column; gap: var(--space-2); border: 0; margin: 0; padding: 0; }
+.field > span, .field > legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: var(--space-2); }
+.grade-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); }
+.grade-pill {
+  min-height: 50px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--sky-200);
+  background: var(--white);
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 6px;
+  transition: all 0.2s;
+}
+.grade-pill:hover { border-color: var(--sky-400); }
+.grade-pill.active {
+  border-color: transparent;
+  background: var(--grad-sky);
+  color: var(--white);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), var(--shadow-sky);
+}
+
+.privacy-note { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; color: var(--ink-soft); text-align: center; line-height: 1.8; }
+
+.welcome-greet { text-align: center; align-items: center; padding: var(--space-7) var(--space-5); }
+.greet-emoji { line-height: 1; }
+.welcome-greet h1 { font-size: 29px; line-height: 1.6; }
+.greet-name {
+  background: var(--grad-pink);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.greet-question { font-size: 20px; color: var(--sky-700); font-weight: 600; }

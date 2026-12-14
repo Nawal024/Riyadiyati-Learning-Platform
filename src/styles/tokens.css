@@ -1,0 +1,64 @@
+/* هوية المنصة: سماوي وأبيض ووردي */
+/* تُدار الألوان والمسافات والظلال من متغيرات هذا الملف فقط */
+:root {
+  /* درجات اللون السماوي */
+  --sky-25: #f6fbff;
+  --sky-50: #ecf8ff;
+  --sky-100: #d6f0ff;
+  --sky-200: #b0e2fc;
+  --sky-300: #7dd3fc;
+  --sky-400: #38bdf8;
+  --sky-500: #0ea5e9;
+  --sky-600: #0284c7;
+  --sky-700: #0369a1;
+
+  /* درجات اللون الوردي */
+  --pink-50: #fff2f8;
+  --pink-100: #ffe2ef;
+  --pink-200: #ffc6de;
+  --pink-300: #ff9cc6;
+  --pink-400: #ff6fab;
+  --pink-500: #ff4f9a;
+  --pink-600: #e5307f;
+
+  /* ألوان النص والحالات */
+  --ink: #0b2540;
+  --ink-soft: #4a6280;
+  --ink-faint: #8ea3b8;
+  --white: #ffffff;
+  --success: #12b981;
+  --success-soft: #e2f8ef;
+  --danger: #f0517a;
+  --danger-soft: #ffe8ee;
+  --gold: #f5b83d;
+
+  /* التدرجات اللونية */
+  --grad-hero: linear-gradient(120deg, var(--sky-400) 0%, var(--sky-300) 48%, var(--pink-300) 100%);
+  --grad-pink: linear-gradient(135deg, #ff7db6 0%, var(--pink-500) 55%, var(--pink-600) 100%);
+  --grad-sky: linear-gradient(135deg, #5ccaf9 0%, var(--sky-500) 60%, var(--sky-600) 100%);
+  --grad-page: linear-gradient(180deg, #eaf7ff 0%, #f8fcff 38%, #fff6fa 100%);
+
+  /* الإطار والزوايا */
+  --radius-sm: 14px;
+  --radius: 22px;
+  --radius-lg: 30px;
+  --border: 1px solid rgba(14, 165, 233, 0.12);
+  --shadow-sm: 0 1px 2px rgba(11, 37, 64, 0.04), 0 6px 18px -10px rgba(14, 116, 166, 0.22);
+  --shadow: 0 2px 4px rgba(11, 37, 64, 0.04), 0 18px 40px -18px rgba(14, 116, 166, 0.38);
+  --shadow-pink: 0 14px 30px -14px rgba(229, 48, 127, 0.6);
+  --shadow-sky: 0 14px 30px -14px rgba(2, 132, 199, 0.55);
+  --glass: rgba(255, 255, 255, 0.78);
+
+  /* مقاييس المسافات */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --content-width: 1120px;
+  --nav-height: 76px;
+  --font: 'Alexandria Variable', 'Segoe UI', Tahoma, sans-serif;
+}
